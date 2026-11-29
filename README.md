@@ -14,18 +14,18 @@ from requests.adapters import HTTPAdapter
 from bs4 import BeautifulSoup
 
 # ================= عدّل بياناتك هنا فقط =================
-BOT_TOKEN = "9288486416:AAFLrEgvH396t5EwZlzfiObYa9OL4xkHG3E"
-CHAT_ID = "6817059045"
+BOT_TOKEN = ":"
+CHAT_ID = ""
 
 # مفتاح Google Gemini / Vertex AI الخاص بك (مُفعّل)
-GEMINI_API_KEY = "AQ.Ab8RN6Ic2M-KmHHyjVGvw7zB3Y6Zzfiolv3C2cPHbQxSPGWSiQ"
+GEMINI_API_KEY = ""
 
 # 1. وضع الاتصال المباشر الذكي من موبايلك (مجاني تماماً)
 USE_DIRECT_FIRST = True
 
 # 2. قائمة المفاتيح الاحتياطية لتخطي الكابتشا (امسح علامة # من أمام السطر المفعّل)
 BACKUP_APIS = [
-     ("scraperapi", "955bdb50966cba096bacb29fe498958b"),
+     ("scraperapi", ""),
     # ("scrapedo", "ضع_مفتاح_scrapedo_هنا"),
 ]
 # =======================================================
